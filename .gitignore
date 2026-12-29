@@ -1,0 +1,13 @@
+# Dépendances et build
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Configuration locale
+.env
+
+# Divers
+*.log
+.DS_Store
+.idea/
+.vscode/
