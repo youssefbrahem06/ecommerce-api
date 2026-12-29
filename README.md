@@ -3,8 +3,7 @@
 Backend d'une plateforme e-commerce : gestion des produits et des utilisateurs.
 Projet du module Développement Web (Backend), ING3, 2026-2027.
 
-**Équipe :** Nom Prénom 1, Nom Prénom 2
-
+**Équipe :** Brahem Youssef, Toukebri Ayoub
 **Technologies :** NestJS, MongoDB, Mongoose, Swagger, Postman
 
 ## Installation
